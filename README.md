@@ -1,6 +1,6 @@
 # sipblocklist
 
-![Addresses: 572 ](https://img.shields.io/badge/Addresses-572-green)
+![Addresses: 573 ](https://img.shields.io/badge/Addresses-573-green)
 
 This blocklist was previously hosted on my website at https://www.gofferje.net.
 
